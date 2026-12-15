@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-PT"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IA Prática · prompts dos reels</title>
+<meta name="description" content="Os prompts dos reels de @iapratica.pt: copia, cola no teu assistente de IA e adapta ao teu trabalho.">
+<style>
+:root{--bg:#0f1115;--card:#181b22;--text:#f2f3f5;--muted:#a3a8b3;--accent:#ffd23f;--line:#2a2f3a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);
+font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:680px;margin:0 auto;padding:32px 18px 64px}
+header{text-align:center;margin-bottom:28px}
+.logo{font-weight:800;font-size:44px;letter-spacing:-1px}.logo span{color:var(--accent)}
+h1{font-size:22px;margin:6px 0 4px}header p{color:var(--muted);margin:0}
+.how{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:24px;color:var(--muted);font-size:15px}
+article{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin-bottom:18px}
+.meta{color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.5px}
+h2{font-size:20px;margin:6px 0 10px}
+ol{margin:0 0 12px;padding-left:20px;color:var(--muted)}ol b{color:var(--text)}
+.prompt{position:relative;background:#0b0d11;border:1px solid var(--line);border-radius:12px;padding:14px;white-space:pre-wrap;font-size:15px}
+button{margin-top:10px;width:100%;border:0;border-radius:10px;padding:12px;font-weight:700;font-size:15px;
+background:var(--accent);color:#111;cursor:pointer}button.ok{background:#3ddc84}
+a{color:var(--accent)}footer{text-align:center;color:var(--muted);font-size:14px;margin-top:32px}
+.empty{text-align:center;color:var(--muted)}
+</style></head><body><main>
+<header><div class="logo">ia<span>.</span></div><h1>Prompts dos reels</h1>
+<p>@iapratica.pt · IA prática para o trabalho</p></header>
+<div class="how">Copia o prompt, cola no ChatGPT, Copilot ou Gemini e troca o que está entre [parênteses retos]
+pelos teus dados. Não partilhes informação confidencial da tua empresa.</div>
+<article id="2026-12-15"><div class="meta">15 de dezembro de 2026 · Ferramentas de IA · <a href="https://www.instagram.com/reel/Dg-2c7tKVwZ/" rel="noopener">ver o reel</a></div><h2>Cria ferramentas sem programar</h2><ol><li><b>Define a ferramenta</b>: Pede ao assistente de IA para criar uma miniaplicação num único ficheiro de HTML. Especifica que queres uma ferramenta visual, como um simulador de propostas comerciais.</li><li><b>Indica as regras</b>: Indica todas as regras de cálculo, os campos que o utilizador deve preencher e a formatação dos resultados em euros.</li><li><b>Abre no navegador</b>: Guarda o código num ficheiro no teu computador e abre-o diretamente no navegador para começares a usar com a tua equipa.</li></ol><div class="prompt" id="p0">Atua como programador experiente. Cria uma calculadora de margens comerciais num ficheiro único em HTML e JavaScript. Inclui campos para [CUSTO DO PRODUTO] e [PREÇO DE VENDA]. Adiciona um botão para calcular o lucro e a percentagem de margem, com design profissional e pronto para abrir no navegador.</div><button data-copy="p0">Copiar prompt</button></article>
+<footer>Novo prompt todos os dias · <a href="https://www.instagram.com/iapratica.pt/">@iapratica.pt</a></footer>
+</main><script>
+document.querySelectorAll('button[data-copy]').forEach(b=>b.addEventListener('click',async()=>{
+ const t=document.getElementById(b.dataset.copy).innerText;
+ try{await navigator.clipboard.writeText(t)}catch(e){const r=document.createRange();
+ r.selectNodeContents(document.getElementById(b.dataset.copy));const s=getSelection();s.removeAllRanges();s.addRange(r);document.execCommand('copy')}
+ b.textContent='Copiado ✓';b.classList.add('ok');setTimeout(()=>{b.textContent='Copiar prompt';b.classList.remove('ok')},2000)}));
+</script></body></html>

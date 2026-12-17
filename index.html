@@ -21,6 +21,10 @@ button{margin-top:10px;width:100%;border:0;border-radius:10px;padding:12px;font-
 background:var(--accent);color:#111;cursor:pointer}button.ok{background:#3ddc84}
 a{color:var(--accent)}footer{text-align:center;color:var(--muted);font-size:14px;margin-top:32px}
 .empty{text-align:center;color:var(--muted)}
+article:has(> a:target){border:2px solid var(--accent);box-shadow:0 0 0 4px rgba(255,210,63,.15)}
+article:has(> a:target)::before{content:"O prompt do reel que viste";display:inline-block;background:var(--accent);
+color:#111;font-weight:700;font-size:13px;border-radius:8px;padding:4px 10px;margin-bottom:10px}
+a[id^="m"]{display:block;position:relative;top:-16px}
 </style></head><body><main>
 <header><div class="logo">ia<span>.</span></div><h1>Prompts dos reels</h1>
 <p>@iapratica.pt · IA prática para o trabalho</p></header>
